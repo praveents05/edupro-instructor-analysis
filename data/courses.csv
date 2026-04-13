@@ -1,0 +1,21 @@
+CourseID,CourseName,Category,Price,DurationHours
+C001,Python Basics,Visualization,3914,23
+C002,Advanced Python,Programming,4653,15
+C003,Java Fundamentals,Programming,3228,33
+C004,SQL for Beginners,Analytics,1543,11
+C005,Data Science Essentials,Analytics,4097,26
+C006,Machine Learning Intro,Programming,3299,38
+C007,Web Development,Analytics,1521,60
+C008,Power BI Analytics,Database,3581,42
+C009,Excel for Data Analysis,Programming,4606,40
+C010,Statistics Basics,Analytics,3136,28
+C011,Deep Learning,AI,4924,40
+C012,NLP Fundamentals,AI,1855,52
+C013,Cloud Computing,Programming,2972,12
+C014,Cyber Security,Analytics,4676,28
+C015,Artificial Intelligence,Database,2142,10
+C016,Pandas Mastery,AI,2727,45
+C017,NumPy Essentials,Visualization,2660,58
+C018,Data Visualization,Analytics,4776,55
+C019,Tableau Basics,Database,3435,46
+C020,Big Data Analytics,AI,2109,54

@@ -1,0 +1,21 @@
+TeacherID,TeacherName,Experience,Rating,Specialization
+T001,Arun Kumar,13,4.4,SQL
+T002,Priya Sharma,10,4.0,Java
+T003,Vikram Singh,4,4.9,SQL
+T004,Sneha Iyer,2,4.1,SQL
+T005,Ravi Teja,14,3.7,Machine Learning
+T006,Meena Krishnan,9,3.8,Python
+T007,Karthik Raj,15,4.5,Java
+T008,Divya Nair,6,3.5,Java
+T009,Suresh Babu,14,4.7,SQL
+T010,Anitha Devi,11,4.3,Python
+T011,Rahul Verma,12,4.6,SQL
+T012,Pooja Patel,8,4.5,SQL
+T013,Ajay Das,10,4.0,Python
+T014,Neha Joshi,12,4.5,Python
+T015,Santhosh Kumar,11,3.8,SQL
+T016,Lakshmi Priya,4,4.0,Python
+T017,Manoj Kumar,15,4.8,Data Science
+T018,Keerthana,2,4.8,Java
+T019,Harish Kumar,12,5.0,Machine Learning
+T020,Nandhini,9,3.6,Java

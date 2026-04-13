@@ -1,0 +1,301 @@
+TransactionID,CourseID,TeacherID,EnrollmentCount,ReviewCount,CourseName,Category,Price,DurationHours,TeacherName,Experience,Rating,Specialization,CourseQualityTier,PopularityLevel
+TR0001,C003,T006,435,345,Java Fundamentals,Programming,3228,33,Meena Krishnan,9,3.8,Python,Average,High
+TR0002,C007,T018,370,222,Web Development,Analytics,1521,60,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0003,C011,T008,92,371,Deep Learning,AI,4924,40,Divya Nair,6,3.5,Java,Average,Low
+TR0004,C016,T004,445,211,Pandas Mastery,AI,2727,45,Sneha Iyer,2,4.1,SQL,Good,High
+TR0005,C018,T006,414,180,Data Visualization,Analytics,4776,55,Meena Krishnan,9,3.8,Python,Average,High
+TR0006,C020,T019,29,73,Big Data Analytics,AI,2109,54,Harish Kumar,12,5.0,Machine Learning,Top Rated,Low
+TR0007,C013,T018,423,387,Cloud Computing,Programming,2972,12,Keerthana,2,4.8,Java,Top Rated,High
+TR0008,C013,T016,216,145,Cloud Computing,Programming,2972,12,Lakshmi Priya,4,4.0,Python,Good,Medium
+TR0009,C011,T002,477,288,Deep Learning,AI,4924,40,Priya Sharma,10,4.0,Java,Good,High
+TR0010,C004,T003,46,187,SQL for Beginners,Analytics,1543,11,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0011,C002,T019,182,208,Advanced Python,Programming,4653,15,Harish Kumar,12,5.0,Machine Learning,Top Rated,Low
+TR0012,C013,T003,229,90,Cloud Computing,Programming,2972,12,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0013,C009,T012,372,193,Excel for Data Analysis,Programming,4606,40,Pooja Patel,8,4.5,SQL,Excellent,Medium
+TR0014,C001,T004,143,238,Python Basics,Visualization,3914,23,Sneha Iyer,2,4.1,SQL,Good,Low
+TR0015,C020,T012,369,177,Big Data Analytics,AI,2109,54,Pooja Patel,8,4.5,SQL,Excellent,Medium
+TR0016,C013,T008,329,10,Cloud Computing,Programming,2972,12,Divya Nair,6,3.5,Java,Average,Medium
+TR0017,C017,T015,157,81,NumPy Essentials,Visualization,2660,58,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0018,C002,T017,240,277,Advanced Python,Programming,4653,15,Manoj Kumar,15,4.8,Data Science,Top Rated,Medium
+TR0019,C015,T018,469,206,Artificial Intelligence,Database,2142,10,Keerthana,2,4.8,Java,Top Rated,High
+TR0020,C012,T008,223,308,NLP Fundamentals,AI,1855,52,Divya Nair,6,3.5,Java,Average,Medium
+TR0021,C013,T007,335,66,Cloud Computing,Programming,2972,12,Karthik Raj,15,4.5,Java,Excellent,Medium
+TR0022,C001,T008,332,301,Python Basics,Visualization,3914,23,Divya Nair,6,3.5,Java,Average,Medium
+TR0023,C005,T005,239,311,Data Science Essentials,Analytics,4097,26,Ravi Teja,14,3.7,Machine Learning,Average,Medium
+TR0024,C016,T006,167,254,Pandas Mastery,AI,2727,45,Meena Krishnan,9,3.8,Python,Average,Low
+TR0025,C001,T018,180,127,Python Basics,Visualization,3914,23,Keerthana,2,4.8,Java,Top Rated,Low
+TR0026,C020,T008,354,237,Big Data Analytics,AI,2109,54,Divya Nair,6,3.5,Java,Average,Medium
+TR0027,C015,T001,121,332,Artificial Intelligence,Database,2142,10,Arun Kumar,13,4.4,SQL,Good,Low
+TR0028,C010,T008,411,130,Statistics Basics,Analytics,3136,28,Divya Nair,6,3.5,Java,Average,High
+TR0029,C010,T012,61,250,Statistics Basics,Analytics,3136,28,Pooja Patel,8,4.5,SQL,Excellent,Low
+TR0030,C014,T008,304,60,Cyber Security,Analytics,4676,28,Divya Nair,6,3.5,Java,Average,Medium
+TR0031,C016,T007,351,349,Pandas Mastery,AI,2727,45,Karthik Raj,15,4.5,Java,Excellent,Medium
+TR0032,C010,T010,244,197,Statistics Basics,Analytics,3136,28,Anitha Devi,11,4.3,Python,Good,Medium
+TR0033,C019,T004,24,120,Tableau Basics,Database,3435,46,Sneha Iyer,2,4.1,SQL,Good,Low
+TR0034,C012,T016,98,55,NLP Fundamentals,AI,1855,52,Lakshmi Priya,4,4.0,Python,Good,Low
+TR0035,C015,T019,322,295,Artificial Intelligence,Database,2142,10,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0036,C007,T016,72,269,Web Development,Analytics,1521,60,Lakshmi Priya,4,4.0,Python,Good,Low
+TR0037,C020,T009,422,41,Big Data Analytics,AI,2109,54,Suresh Babu,14,4.7,SQL,Excellent,High
+TR0038,C016,T015,122,77,Pandas Mastery,AI,2727,45,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0039,C013,T013,48,53,Cloud Computing,Programming,2972,12,Ajay Das,10,4.0,Python,Good,Low
+TR0040,C011,T017,298,104,Deep Learning,AI,4924,40,Manoj Kumar,15,4.8,Data Science,Top Rated,Medium
+TR0041,C007,T011,311,144,Web Development,Analytics,1521,60,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0042,C020,T013,348,311,Big Data Analytics,AI,2109,54,Ajay Das,10,4.0,Python,Good,Medium
+TR0043,C005,T001,23,348,Data Science Essentials,Analytics,4097,26,Arun Kumar,13,4.4,SQL,Good,Low
+TR0044,C003,T012,324,104,Java Fundamentals,Programming,3228,33,Pooja Patel,8,4.5,SQL,Excellent,Medium
+TR0045,C006,T014,411,229,Machine Learning Intro,Programming,3299,38,Neha Joshi,12,4.5,Python,Excellent,High
+TR0046,C001,T005,387,200,Python Basics,Visualization,3914,23,Ravi Teja,14,3.7,Machine Learning,Average,Medium
+TR0047,C004,T005,355,267,SQL for Beginners,Analytics,1543,11,Ravi Teja,14,3.7,Machine Learning,Average,Medium
+TR0048,C008,T008,296,79,Power BI Analytics,Database,3581,42,Divya Nair,6,3.5,Java,Average,Medium
+TR0049,C013,T005,149,92,Cloud Computing,Programming,2972,12,Ravi Teja,14,3.7,Machine Learning,Average,Low
+TR0050,C019,T001,205,117,Tableau Basics,Database,3435,46,Arun Kumar,13,4.4,SQL,Good,Medium
+TR0051,C003,T013,499,24,Java Fundamentals,Programming,3228,33,Ajay Das,10,4.0,Python,Good,High
+TR0052,C019,T009,171,206,Tableau Basics,Database,3435,46,Suresh Babu,14,4.7,SQL,Excellent,Low
+TR0053,C004,T011,36,234,SQL for Beginners,Analytics,1543,11,Rahul Verma,12,4.6,SQL,Excellent,Low
+TR0054,C005,T013,365,298,Data Science Essentials,Analytics,4097,26,Ajay Das,10,4.0,Python,Good,Medium
+TR0055,C018,T009,30,289,Data Visualization,Analytics,4776,55,Suresh Babu,14,4.7,SQL,Excellent,Low
+TR0056,C012,T017,99,234,NLP Fundamentals,AI,1855,52,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0057,C016,T012,475,246,Pandas Mastery,AI,2727,45,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0058,C017,T003,187,342,NumPy Essentials,Visualization,2660,58,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0059,C003,T009,109,63,Java Fundamentals,Programming,3228,33,Suresh Babu,14,4.7,SQL,Excellent,Low
+TR0060,C015,T002,21,206,Artificial Intelligence,Database,2142,10,Priya Sharma,10,4.0,Java,Good,Low
+TR0061,C012,T008,420,364,NLP Fundamentals,AI,1855,52,Divya Nair,6,3.5,Java,Average,High
+TR0062,C006,T017,299,285,Machine Learning Intro,Programming,3299,38,Manoj Kumar,15,4.8,Data Science,Top Rated,Medium
+TR0063,C014,T014,306,133,Cyber Security,Analytics,4676,28,Neha Joshi,12,4.5,Python,Excellent,Medium
+TR0064,C008,T013,458,301,Power BI Analytics,Database,3581,42,Ajay Das,10,4.0,Python,Good,High
+TR0065,C010,T019,448,274,Statistics Basics,Analytics,3136,28,Harish Kumar,12,5.0,Machine Learning,Top Rated,High
+TR0066,C006,T007,261,391,Machine Learning Intro,Programming,3299,38,Karthik Raj,15,4.5,Java,Excellent,Medium
+TR0067,C012,T019,379,115,NLP Fundamentals,AI,1855,52,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0068,C017,T018,71,113,NumPy Essentials,Visualization,2660,58,Keerthana,2,4.8,Java,Top Rated,Low
+TR0069,C020,T013,24,159,Big Data Analytics,AI,2109,54,Ajay Das,10,4.0,Python,Good,Low
+TR0070,C008,T018,308,253,Power BI Analytics,Database,3581,42,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0071,C003,T002,414,232,Java Fundamentals,Programming,3228,33,Priya Sharma,10,4.0,Java,Good,High
+TR0072,C005,T016,247,83,Data Science Essentials,Analytics,4097,26,Lakshmi Priya,4,4.0,Python,Good,Medium
+TR0073,C014,T020,168,99,Cyber Security,Analytics,4676,28,Nandhini,9,3.6,Java,Average,Low
+TR0074,C019,T008,245,334,Tableau Basics,Database,3435,46,Divya Nair,6,3.5,Java,Average,Medium
+TR0075,C006,T016,479,343,Machine Learning Intro,Programming,3299,38,Lakshmi Priya,4,4.0,Python,Good,High
+TR0076,C019,T016,120,240,Tableau Basics,Database,3435,46,Lakshmi Priya,4,4.0,Python,Good,Low
+TR0077,C004,T001,440,294,SQL for Beginners,Analytics,1543,11,Arun Kumar,13,4.4,SQL,Good,High
+TR0078,C010,T004,359,251,Statistics Basics,Analytics,3136,28,Sneha Iyer,2,4.1,SQL,Good,Medium
+TR0079,C001,T007,429,391,Python Basics,Visualization,3914,23,Karthik Raj,15,4.5,Java,Excellent,High
+TR0080,C013,T020,302,19,Cloud Computing,Programming,2972,12,Nandhini,9,3.6,Java,Average,Medium
+TR0081,C002,T012,220,31,Advanced Python,Programming,4653,15,Pooja Patel,8,4.5,SQL,Excellent,Medium
+TR0082,C018,T003,203,155,Data Visualization,Analytics,4776,55,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0083,C018,T018,214,327,Data Visualization,Analytics,4776,55,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0084,C006,T006,436,22,Machine Learning Intro,Programming,3299,38,Meena Krishnan,9,3.8,Python,Average,High
+TR0085,C020,T002,334,279,Big Data Analytics,AI,2109,54,Priya Sharma,10,4.0,Java,Good,Medium
+TR0086,C017,T007,105,16,NumPy Essentials,Visualization,2660,58,Karthik Raj,15,4.5,Java,Excellent,Low
+TR0087,C007,T003,226,119,Web Development,Analytics,1521,60,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0088,C002,T015,457,126,Advanced Python,Programming,4653,15,Santhosh Kumar,11,3.8,SQL,Average,High
+TR0089,C015,T008,491,290,Artificial Intelligence,Database,2142,10,Divya Nair,6,3.5,Java,Average,High
+TR0090,C003,T014,172,365,Java Fundamentals,Programming,3228,33,Neha Joshi,12,4.5,Python,Excellent,Low
+TR0091,C017,T011,361,41,NumPy Essentials,Visualization,2660,58,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0092,C020,T010,144,167,Big Data Analytics,AI,2109,54,Anitha Devi,11,4.3,Python,Good,Low
+TR0093,C007,T020,291,260,Web Development,Analytics,1521,60,Nandhini,9,3.6,Java,Average,Medium
+TR0094,C015,T012,308,391,Artificial Intelligence,Database,2142,10,Pooja Patel,8,4.5,SQL,Excellent,Medium
+TR0095,C018,T007,445,88,Data Visualization,Analytics,4776,55,Karthik Raj,15,4.5,Java,Excellent,High
+TR0096,C001,T001,366,125,Python Basics,Visualization,3914,23,Arun Kumar,13,4.4,SQL,Good,Medium
+TR0097,C017,T002,33,188,NumPy Essentials,Visualization,2660,58,Priya Sharma,10,4.0,Java,Good,Low
+TR0098,C005,T018,346,78,Data Science Essentials,Analytics,4097,26,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0099,C009,T011,355,357,Excel for Data Analysis,Programming,4606,40,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0100,C016,T015,446,311,Pandas Mastery,AI,2727,45,Santhosh Kumar,11,3.8,SQL,Average,High
+TR0101,C005,T015,418,317,Data Science Essentials,Analytics,4097,26,Santhosh Kumar,11,3.8,SQL,Average,High
+TR0102,C002,T012,497,296,Advanced Python,Programming,4653,15,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0103,C006,T003,175,147,Machine Learning Intro,Programming,3299,38,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0104,C002,T009,253,289,Advanced Python,Programming,4653,15,Suresh Babu,14,4.7,SQL,Excellent,Medium
+TR0105,C009,T017,197,159,Excel for Data Analysis,Programming,4606,40,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0106,C020,T006,134,367,Big Data Analytics,AI,2109,54,Meena Krishnan,9,3.8,Python,Average,Low
+TR0107,C017,T015,129,89,NumPy Essentials,Visualization,2660,58,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0108,C018,T011,115,152,Data Visualization,Analytics,4776,55,Rahul Verma,12,4.6,SQL,Excellent,Low
+TR0109,C015,T019,164,203,Artificial Intelligence,Database,2142,10,Harish Kumar,12,5.0,Machine Learning,Top Rated,Low
+TR0110,C014,T007,30,140,Cyber Security,Analytics,4676,28,Karthik Raj,15,4.5,Java,Excellent,Low
+TR0111,C010,T003,114,340,Statistics Basics,Analytics,3136,28,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0112,C003,T001,431,80,Java Fundamentals,Programming,3228,33,Arun Kumar,13,4.4,SQL,Good,High
+TR0113,C014,T005,120,10,Cyber Security,Analytics,4676,28,Ravi Teja,14,3.7,Machine Learning,Average,Low
+TR0114,C017,T002,496,250,NumPy Essentials,Visualization,2660,58,Priya Sharma,10,4.0,Java,Good,High
+TR0115,C004,T013,435,383,SQL for Beginners,Analytics,1543,11,Ajay Das,10,4.0,Python,Good,High
+TR0116,C010,T005,194,272,Statistics Basics,Analytics,3136,28,Ravi Teja,14,3.7,Machine Learning,Average,Low
+TR0117,C016,T011,481,380,Pandas Mastery,AI,2727,45,Rahul Verma,12,4.6,SQL,Excellent,High
+TR0118,C007,T001,485,366,Web Development,Analytics,1521,60,Arun Kumar,13,4.4,SQL,Good,High
+TR0119,C011,T010,63,94,Deep Learning,AI,4924,40,Anitha Devi,11,4.3,Python,Good,Low
+TR0120,C010,T007,133,129,Statistics Basics,Analytics,3136,28,Karthik Raj,15,4.5,Java,Excellent,Low
+TR0121,C019,T006,304,97,Tableau Basics,Database,3435,46,Meena Krishnan,9,3.8,Python,Average,Medium
+TR0122,C018,T005,461,31,Data Visualization,Analytics,4776,55,Ravi Teja,14,3.7,Machine Learning,Average,High
+TR0123,C010,T011,172,22,Statistics Basics,Analytics,3136,28,Rahul Verma,12,4.6,SQL,Excellent,Low
+TR0124,C019,T005,141,158,Tableau Basics,Database,3435,46,Ravi Teja,14,3.7,Machine Learning,Average,Low
+TR0125,C003,T011,453,316,Java Fundamentals,Programming,3228,33,Rahul Verma,12,4.6,SQL,Excellent,High
+TR0126,C019,T005,428,299,Tableau Basics,Database,3435,46,Ravi Teja,14,3.7,Machine Learning,Average,High
+TR0127,C009,T012,473,93,Excel for Data Analysis,Programming,4606,40,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0128,C007,T010,494,109,Web Development,Analytics,1521,60,Anitha Devi,11,4.3,Python,Good,High
+TR0129,C017,T007,461,310,NumPy Essentials,Visualization,2660,58,Karthik Raj,15,4.5,Java,Excellent,High
+TR0130,C012,T001,117,391,NLP Fundamentals,AI,1855,52,Arun Kumar,13,4.4,SQL,Good,Low
+TR0131,C017,T013,54,372,NumPy Essentials,Visualization,2660,58,Ajay Das,10,4.0,Python,Good,Low
+TR0132,C019,T005,325,291,Tableau Basics,Database,3435,46,Ravi Teja,14,3.7,Machine Learning,Average,Medium
+TR0133,C003,T010,21,64,Java Fundamentals,Programming,3228,33,Anitha Devi,11,4.3,Python,Good,Low
+TR0134,C002,T014,319,74,Advanced Python,Programming,4653,15,Neha Joshi,12,4.5,Python,Excellent,Medium
+TR0135,C002,T004,217,198,Advanced Python,Programming,4653,15,Sneha Iyer,2,4.1,SQL,Good,Medium
+TR0136,C014,T012,473,50,Cyber Security,Analytics,4676,28,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0137,C002,T010,473,357,Advanced Python,Programming,4653,15,Anitha Devi,11,4.3,Python,Good,High
+TR0138,C014,T019,281,14,Cyber Security,Analytics,4676,28,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0139,C010,T011,192,86,Statistics Basics,Analytics,3136,28,Rahul Verma,12,4.6,SQL,Excellent,Low
+TR0140,C015,T016,425,103,Artificial Intelligence,Database,2142,10,Lakshmi Priya,4,4.0,Python,Good,High
+TR0141,C008,T009,183,173,Power BI Analytics,Database,3581,42,Suresh Babu,14,4.7,SQL,Excellent,Low
+TR0142,C003,T008,25,62,Java Fundamentals,Programming,3228,33,Divya Nair,6,3.5,Java,Average,Low
+TR0143,C005,T019,356,256,Data Science Essentials,Analytics,4097,26,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0144,C012,T015,139,64,NLP Fundamentals,AI,1855,52,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0145,C007,T005,205,94,Web Development,Analytics,1521,60,Ravi Teja,14,3.7,Machine Learning,Average,Medium
+TR0146,C019,T013,437,20,Tableau Basics,Database,3435,46,Ajay Das,10,4.0,Python,Good,High
+TR0147,C002,T013,43,18,Advanced Python,Programming,4653,15,Ajay Das,10,4.0,Python,Good,Low
+TR0148,C003,T019,370,279,Java Fundamentals,Programming,3228,33,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0149,C004,T010,266,74,SQL for Beginners,Analytics,1543,11,Anitha Devi,11,4.3,Python,Good,Medium
+TR0150,C002,T017,157,74,Advanced Python,Programming,4653,15,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0151,C003,T018,24,275,Java Fundamentals,Programming,3228,33,Keerthana,2,4.8,Java,Top Rated,Low
+TR0152,C011,T008,303,92,Deep Learning,AI,4924,40,Divya Nair,6,3.5,Java,Average,Medium
+TR0153,C004,T003,85,311,SQL for Beginners,Analytics,1543,11,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0154,C002,T018,250,193,Advanced Python,Programming,4653,15,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0155,C018,T010,232,59,Data Visualization,Analytics,4776,55,Anitha Devi,11,4.3,Python,Good,Medium
+TR0156,C013,T018,117,14,Cloud Computing,Programming,2972,12,Keerthana,2,4.8,Java,Top Rated,Low
+TR0157,C015,T004,21,66,Artificial Intelligence,Database,2142,10,Sneha Iyer,2,4.1,SQL,Good,Low
+TR0158,C008,T008,279,73,Power BI Analytics,Database,3581,42,Divya Nair,6,3.5,Java,Average,Medium
+TR0159,C015,T008,288,27,Artificial Intelligence,Database,2142,10,Divya Nair,6,3.5,Java,Average,Medium
+TR0160,C015,T011,378,80,Artificial Intelligence,Database,2142,10,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0161,C014,T008,310,112,Cyber Security,Analytics,4676,28,Divya Nair,6,3.5,Java,Average,Medium
+TR0162,C002,T015,150,314,Advanced Python,Programming,4653,15,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0163,C005,T002,237,207,Data Science Essentials,Analytics,4097,26,Priya Sharma,10,4.0,Java,Good,Medium
+TR0164,C009,T011,445,210,Excel for Data Analysis,Programming,4606,40,Rahul Verma,12,4.6,SQL,Excellent,High
+TR0165,C009,T003,355,369,Excel for Data Analysis,Programming,4606,40,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0166,C009,T016,238,272,Excel for Data Analysis,Programming,4606,40,Lakshmi Priya,4,4.0,Python,Good,Medium
+TR0167,C007,T010,264,327,Web Development,Analytics,1521,60,Anitha Devi,11,4.3,Python,Good,Medium
+TR0168,C006,T004,134,281,Machine Learning Intro,Programming,3299,38,Sneha Iyer,2,4.1,SQL,Good,Low
+TR0169,C005,T002,436,116,Data Science Essentials,Analytics,4097,26,Priya Sharma,10,4.0,Java,Good,High
+TR0170,C005,T008,78,239,Data Science Essentials,Analytics,4097,26,Divya Nair,6,3.5,Java,Average,Low
+TR0171,C007,T020,311,365,Web Development,Analytics,1521,60,Nandhini,9,3.6,Java,Average,Medium
+TR0172,C004,T002,249,351,SQL for Beginners,Analytics,1543,11,Priya Sharma,10,4.0,Java,Good,Medium
+TR0173,C006,T020,465,103,Machine Learning Intro,Programming,3299,38,Nandhini,9,3.6,Java,Average,High
+TR0174,C020,T008,169,322,Big Data Analytics,AI,2109,54,Divya Nair,6,3.5,Java,Average,Low
+TR0175,C013,T003,36,252,Cloud Computing,Programming,2972,12,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0176,C010,T009,374,189,Statistics Basics,Analytics,3136,28,Suresh Babu,14,4.7,SQL,Excellent,Medium
+TR0177,C008,T008,369,321,Power BI Analytics,Database,3581,42,Divya Nair,6,3.5,Java,Average,Medium
+TR0178,C014,T009,465,313,Cyber Security,Analytics,4676,28,Suresh Babu,14,4.7,SQL,Excellent,High
+TR0179,C009,T014,220,137,Excel for Data Analysis,Programming,4606,40,Neha Joshi,12,4.5,Python,Excellent,Medium
+TR0180,C010,T009,477,252,Statistics Basics,Analytics,3136,28,Suresh Babu,14,4.7,SQL,Excellent,High
+TR0181,C013,T008,215,392,Cloud Computing,Programming,2972,12,Divya Nair,6,3.5,Java,Average,Medium
+TR0182,C002,T014,493,395,Advanced Python,Programming,4653,15,Neha Joshi,12,4.5,Python,Excellent,High
+TR0183,C018,T017,90,346,Data Visualization,Analytics,4776,55,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0184,C001,T017,266,80,Python Basics,Visualization,3914,23,Manoj Kumar,15,4.8,Data Science,Top Rated,Medium
+TR0185,C009,T009,467,127,Excel for Data Analysis,Programming,4606,40,Suresh Babu,14,4.7,SQL,Excellent,High
+TR0186,C016,T006,26,289,Pandas Mastery,AI,2727,45,Meena Krishnan,9,3.8,Python,Average,Low
+TR0187,C017,T001,330,307,NumPy Essentials,Visualization,2660,58,Arun Kumar,13,4.4,SQL,Good,Medium
+TR0188,C007,T018,21,258,Web Development,Analytics,1521,60,Keerthana,2,4.8,Java,Top Rated,Low
+TR0189,C012,T002,426,87,NLP Fundamentals,AI,1855,52,Priya Sharma,10,4.0,Java,Good,High
+TR0190,C018,T002,448,41,Data Visualization,Analytics,4776,55,Priya Sharma,10,4.0,Java,Good,High
+TR0191,C003,T018,440,313,Java Fundamentals,Programming,3228,33,Keerthana,2,4.8,Java,Top Rated,High
+TR0192,C014,T012,286,317,Cyber Security,Analytics,4676,28,Pooja Patel,8,4.5,SQL,Excellent,Medium
+TR0193,C010,T015,145,279,Statistics Basics,Analytics,3136,28,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0194,C018,T007,478,222,Data Visualization,Analytics,4776,55,Karthik Raj,15,4.5,Java,Excellent,High
+TR0195,C005,T016,462,379,Data Science Essentials,Analytics,4097,26,Lakshmi Priya,4,4.0,Python,Good,High
+TR0196,C015,T014,344,392,Artificial Intelligence,Database,2142,10,Neha Joshi,12,4.5,Python,Excellent,Medium
+TR0197,C016,T015,381,264,Pandas Mastery,AI,2727,45,Santhosh Kumar,11,3.8,SQL,Average,Medium
+TR0198,C002,T013,188,144,Advanced Python,Programming,4653,15,Ajay Das,10,4.0,Python,Good,Low
+TR0199,C003,T020,482,15,Java Fundamentals,Programming,3228,33,Nandhini,9,3.6,Java,Average,High
+TR0200,C011,T017,490,281,Deep Learning,AI,4924,40,Manoj Kumar,15,4.8,Data Science,Top Rated,High
+TR0201,C020,T010,221,76,Big Data Analytics,AI,2109,54,Anitha Devi,11,4.3,Python,Good,Medium
+TR0202,C004,T016,359,291,SQL for Beginners,Analytics,1543,11,Lakshmi Priya,4,4.0,Python,Good,Medium
+TR0203,C006,T006,429,19,Machine Learning Intro,Programming,3299,38,Meena Krishnan,9,3.8,Python,Average,High
+TR0204,C007,T018,357,176,Web Development,Analytics,1521,60,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0205,C006,T018,44,390,Machine Learning Intro,Programming,3299,38,Keerthana,2,4.8,Java,Top Rated,Low
+TR0206,C014,T013,175,158,Cyber Security,Analytics,4676,28,Ajay Das,10,4.0,Python,Good,Low
+TR0207,C020,T016,311,112,Big Data Analytics,AI,2109,54,Lakshmi Priya,4,4.0,Python,Good,Medium
+TR0208,C006,T001,277,168,Machine Learning Intro,Programming,3299,38,Arun Kumar,13,4.4,SQL,Good,Medium
+TR0209,C014,T005,89,340,Cyber Security,Analytics,4676,28,Ravi Teja,14,3.7,Machine Learning,Average,Low
+TR0210,C020,T010,68,96,Big Data Analytics,AI,2109,54,Anitha Devi,11,4.3,Python,Good,Low
+TR0211,C003,T011,459,122,Java Fundamentals,Programming,3228,33,Rahul Verma,12,4.6,SQL,Excellent,High
+TR0212,C019,T002,270,210,Tableau Basics,Database,3435,46,Priya Sharma,10,4.0,Java,Good,Medium
+TR0213,C017,T015,403,395,NumPy Essentials,Visualization,2660,58,Santhosh Kumar,11,3.8,SQL,Average,High
+TR0214,C020,T003,418,231,Big Data Analytics,AI,2109,54,Vikram Singh,4,4.9,SQL,Top Rated,High
+TR0215,C003,T019,409,271,Java Fundamentals,Programming,3228,33,Harish Kumar,12,5.0,Machine Learning,Top Rated,High
+TR0216,C019,T016,89,181,Tableau Basics,Database,3435,46,Lakshmi Priya,4,4.0,Python,Good,Low
+TR0217,C006,T017,447,51,Machine Learning Intro,Programming,3299,38,Manoj Kumar,15,4.8,Data Science,Top Rated,High
+TR0218,C018,T005,434,125,Data Visualization,Analytics,4776,55,Ravi Teja,14,3.7,Machine Learning,Average,High
+TR0219,C019,T003,304,140,Tableau Basics,Database,3435,46,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0220,C006,T013,365,284,Machine Learning Intro,Programming,3299,38,Ajay Das,10,4.0,Python,Good,Medium
+TR0221,C017,T003,283,279,NumPy Essentials,Visualization,2660,58,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0222,C015,T001,199,326,Artificial Intelligence,Database,2142,10,Arun Kumar,13,4.4,SQL,Good,Low
+TR0223,C013,T017,238,37,Cloud Computing,Programming,2972,12,Manoj Kumar,15,4.8,Data Science,Top Rated,Medium
+TR0224,C009,T006,89,349,Excel for Data Analysis,Programming,4606,40,Meena Krishnan,9,3.8,Python,Average,Low
+TR0225,C005,T002,470,330,Data Science Essentials,Analytics,4097,26,Priya Sharma,10,4.0,Java,Good,High
+TR0226,C007,T015,231,157,Web Development,Analytics,1521,60,Santhosh Kumar,11,3.8,SQL,Average,Medium
+TR0227,C007,T019,168,340,Web Development,Analytics,1521,60,Harish Kumar,12,5.0,Machine Learning,Top Rated,Low
+TR0228,C009,T019,354,180,Excel for Data Analysis,Programming,4606,40,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0229,C017,T006,179,364,NumPy Essentials,Visualization,2660,58,Meena Krishnan,9,3.8,Python,Average,Low
+TR0230,C015,T003,454,346,Artificial Intelligence,Database,2142,10,Vikram Singh,4,4.9,SQL,Top Rated,High
+TR0231,C006,T019,378,274,Machine Learning Intro,Programming,3299,38,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0232,C003,T012,479,129,Java Fundamentals,Programming,3228,33,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0233,C014,T009,469,58,Cyber Security,Analytics,4676,28,Suresh Babu,14,4.7,SQL,Excellent,High
+TR0234,C015,T016,120,279,Artificial Intelligence,Database,2142,10,Lakshmi Priya,4,4.0,Python,Good,Low
+TR0235,C009,T014,139,64,Excel for Data Analysis,Programming,4606,40,Neha Joshi,12,4.5,Python,Excellent,Low
+TR0236,C010,T002,284,221,Statistics Basics,Analytics,3136,28,Priya Sharma,10,4.0,Java,Good,Medium
+TR0237,C003,T011,270,27,Java Fundamentals,Programming,3228,33,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0238,C003,T008,284,10,Java Fundamentals,Programming,3228,33,Divya Nair,6,3.5,Java,Average,Medium
+TR0239,C010,T015,61,49,Statistics Basics,Analytics,3136,28,Santhosh Kumar,11,3.8,SQL,Average,Low
+TR0240,C001,T002,125,371,Python Basics,Visualization,3914,23,Priya Sharma,10,4.0,Java,Good,Low
+TR0241,C016,T014,429,115,Pandas Mastery,AI,2727,45,Neha Joshi,12,4.5,Python,Excellent,High
+TR0242,C016,T019,357,232,Pandas Mastery,AI,2727,45,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0243,C011,T011,123,92,Deep Learning,AI,4924,40,Rahul Verma,12,4.6,SQL,Excellent,Low
+TR0244,C013,T006,66,259,Cloud Computing,Programming,2972,12,Meena Krishnan,9,3.8,Python,Average,Low
+TR0245,C008,T011,422,385,Power BI Analytics,Database,3581,42,Rahul Verma,12,4.6,SQL,Excellent,High
+TR0246,C011,T018,431,83,Deep Learning,AI,4924,40,Keerthana,2,4.8,Java,Top Rated,High
+TR0247,C020,T017,267,396,Big Data Analytics,AI,2109,54,Manoj Kumar,15,4.8,Data Science,Top Rated,Medium
+TR0248,C009,T015,355,339,Excel for Data Analysis,Programming,4606,40,Santhosh Kumar,11,3.8,SQL,Average,Medium
+TR0249,C003,T011,321,184,Java Fundamentals,Programming,3228,33,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0250,C002,T003,243,369,Advanced Python,Programming,4653,15,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0251,C008,T011,216,349,Power BI Analytics,Database,3581,42,Rahul Verma,12,4.6,SQL,Excellent,Medium
+TR0252,C018,T011,78,236,Data Visualization,Analytics,4776,55,Rahul Verma,12,4.6,SQL,Excellent,Low
+TR0253,C004,T014,417,41,SQL for Beginners,Analytics,1543,11,Neha Joshi,12,4.5,Python,Excellent,High
+TR0254,C008,T006,117,108,Power BI Analytics,Database,3581,42,Meena Krishnan,9,3.8,Python,Average,Low
+TR0255,C018,T016,492,60,Data Visualization,Analytics,4776,55,Lakshmi Priya,4,4.0,Python,Good,High
+TR0256,C002,T011,442,377,Advanced Python,Programming,4653,15,Rahul Verma,12,4.6,SQL,Excellent,High
+TR0257,C006,T013,339,65,Machine Learning Intro,Programming,3299,38,Ajay Das,10,4.0,Python,Good,Medium
+TR0258,C019,T004,357,160,Tableau Basics,Database,3435,46,Sneha Iyer,2,4.1,SQL,Good,Medium
+TR0259,C004,T019,43,209,SQL for Beginners,Analytics,1543,11,Harish Kumar,12,5.0,Machine Learning,Top Rated,Low
+TR0260,C018,T014,473,48,Data Visualization,Analytics,4776,55,Neha Joshi,12,4.5,Python,Excellent,High
+TR0261,C014,T010,326,396,Cyber Security,Analytics,4676,28,Anitha Devi,11,4.3,Python,Good,Medium
+TR0262,C006,T007,174,104,Machine Learning Intro,Programming,3299,38,Karthik Raj,15,4.5,Java,Excellent,Low
+TR0263,C012,T009,499,154,NLP Fundamentals,AI,1855,52,Suresh Babu,14,4.7,SQL,Excellent,High
+TR0264,C015,T014,157,53,Artificial Intelligence,Database,2142,10,Neha Joshi,12,4.5,Python,Excellent,Low
+TR0265,C018,T013,261,318,Data Visualization,Analytics,4776,55,Ajay Das,10,4.0,Python,Good,Medium
+TR0266,C011,T014,229,305,Deep Learning,AI,4924,40,Neha Joshi,12,4.5,Python,Excellent,Medium
+TR0267,C007,T008,121,237,Web Development,Analytics,1521,60,Divya Nair,6,3.5,Java,Average,Low
+TR0268,C017,T015,281,146,NumPy Essentials,Visualization,2660,58,Santhosh Kumar,11,3.8,SQL,Average,Medium
+TR0269,C001,T007,220,57,Python Basics,Visualization,3914,23,Karthik Raj,15,4.5,Java,Excellent,Medium
+TR0270,C003,T005,112,146,Java Fundamentals,Programming,3228,33,Ravi Teja,14,3.7,Machine Learning,Average,Low
+TR0271,C005,T017,68,192,Data Science Essentials,Analytics,4097,26,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0272,C011,T014,372,22,Deep Learning,AI,4924,40,Neha Joshi,12,4.5,Python,Excellent,Medium
+TR0273,C020,T014,156,220,Big Data Analytics,AI,2109,54,Neha Joshi,12,4.5,Python,Excellent,Low
+TR0274,C020,T005,232,157,Big Data Analytics,AI,2109,54,Ravi Teja,14,3.7,Machine Learning,Average,Medium
+TR0275,C005,T003,359,10,Data Science Essentials,Analytics,4097,26,Vikram Singh,4,4.9,SQL,Top Rated,Medium
+TR0276,C003,T003,447,10,Java Fundamentals,Programming,3228,33,Vikram Singh,4,4.9,SQL,Top Rated,High
+TR0277,C015,T016,475,81,Artificial Intelligence,Database,2142,10,Lakshmi Priya,4,4.0,Python,Good,High
+TR0278,C009,T016,74,164,Excel for Data Analysis,Programming,4606,40,Lakshmi Priya,4,4.0,Python,Good,Low
+TR0279,C018,T017,167,132,Data Visualization,Analytics,4776,55,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0280,C017,T013,499,155,NumPy Essentials,Visualization,2660,58,Ajay Das,10,4.0,Python,Good,High
+TR0281,C009,T008,415,382,Excel for Data Analysis,Programming,4606,40,Divya Nair,6,3.5,Java,Average,High
+TR0282,C012,T010,107,154,NLP Fundamentals,AI,1855,52,Anitha Devi,11,4.3,Python,Good,Low
+TR0283,C006,T018,456,288,Machine Learning Intro,Programming,3299,38,Keerthana,2,4.8,Java,Top Rated,High
+TR0284,C001,T012,443,304,Python Basics,Visualization,3914,23,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0285,C004,T008,195,256,SQL for Beginners,Analytics,1543,11,Divya Nair,6,3.5,Java,Average,Low
+TR0286,C009,T018,231,348,Excel for Data Analysis,Programming,4606,40,Keerthana,2,4.8,Java,Top Rated,Medium
+TR0287,C007,T007,472,39,Web Development,Analytics,1521,60,Karthik Raj,15,4.5,Java,Excellent,High
+TR0288,C002,T012,442,345,Advanced Python,Programming,4653,15,Pooja Patel,8,4.5,SQL,Excellent,High
+TR0289,C007,T010,399,397,Web Development,Analytics,1521,60,Anitha Devi,11,4.3,Python,Good,Medium
+TR0290,C016,T017,153,152,Pandas Mastery,AI,2727,45,Manoj Kumar,15,4.8,Data Science,Top Rated,Low
+TR0291,C010,T019,331,291,Statistics Basics,Analytics,3136,28,Harish Kumar,12,5.0,Machine Learning,Top Rated,Medium
+TR0292,C006,T009,385,35,Machine Learning Intro,Programming,3299,38,Suresh Babu,14,4.7,SQL,Excellent,Medium
+TR0293,C012,T002,482,156,NLP Fundamentals,AI,1855,52,Priya Sharma,10,4.0,Java,Good,High
+TR0294,C018,T004,291,396,Data Visualization,Analytics,4776,55,Sneha Iyer,2,4.1,SQL,Good,Medium
+TR0295,C008,T002,275,304,Power BI Analytics,Database,3581,42,Priya Sharma,10,4.0,Java,Good,Medium
+TR0296,C017,T003,138,318,NumPy Essentials,Visualization,2660,58,Vikram Singh,4,4.9,SQL,Top Rated,Low
+TR0297,C019,T002,323,347,Tableau Basics,Database,3435,46,Priya Sharma,10,4.0,Java,Good,Medium
+TR0298,C017,T013,218,168,NumPy Essentials,Visualization,2660,58,Ajay Das,10,4.0,Python,Good,Medium
+TR0299,C009,T019,132,119,Excel for Data Analysis,Programming,4606,40,Harish Kumar,12,5.0,Machine Learning,Top Rated,Low
+TR0300,C014,T004,293,111,Cyber Security,Analytics,4676,28,Sneha Iyer,2,4.1,SQL,Good,Medium
