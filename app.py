@@ -15,7 +15,7 @@ st.title("🎓 EduPro Instructor & Course Quality Dashboard")
 # LOAD DATA
 # -------------------------------
 
-df = pd.read_csv(r"D:/Data Science/EduPro_Project/data/merged_edupro_data.csv")
+df = pd.read_csv("data/merged_edupro_data.csv")
 
 # Create target again (for safety)
 def classify_course_quality(rating):
